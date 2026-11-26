@@ -4,8 +4,10 @@ payload:
  - DOMAIN-SUFFIX,twimg.com
  - DOMAIN-SUFFIX,twimg.org
  - DOMAIN-SUFFIX,x.com
+ - DOMAIN-SUFFIX,grok.com
  - DOMAIN-SUFFIX,t.me
  - DOMAIN-SUFFIX,tdesktop.com
  - DOMAIN-SUFFIX,cursor.com
  - DOMAIN-KEYWORD,twitter
  - DOMAIN-KEYWORD,cursor
+ - DOMAIN-KEYWORD,grok
